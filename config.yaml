@@ -13,7 +13,7 @@ pool:
     - "stars:5000..9999"
     - "stars:2000..4999"
     - "stars:1000..1999"
-  pool_max: 5000               # 活跃池上限，超出按保留分淘汰
+  pool_max: 3000               # 活跃池上限，超出按保留分淘汰；3000=REST 快照引擎小时预算(5000次/h)的60%安全区，5000 时池达 96.9% 撞限流墙致停更(2026-11-12起, 见 fault-analysis/)
   trending_keep_days: 30       # trending 入池保鲜期（天）
   fast_riser_top: 500          # 上一快照日增 Top N 入池
 
