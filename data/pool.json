@@ -1,14 +1,14 @@
 {
   "schema_v": 1,
-  "updated_at": "2026-12-10T17:16:09+00:00",
+  "updated_at": "2026-12-11T18:33:44+00:00",
   "stats": {
     "total": 3000,
     "by_first_reason": {
-      "new_star": 2021,
-      "trending_recent": 978,
+      "new_star": 2001,
+      "trending_recent": 998,
       "fast_riser": 1
     },
-    "dropped": 2572
+    "dropped": 2609
   },
   "repos": [
     {
@@ -162,7 +162,8 @@
       "full_name": "12britz/awesome-free-models",
       "repo_id": 1261170027,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-12-09",
       "meta": {
@@ -306,6 +307,34 @@
         "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
         "created_at": "2026-11-21T23:16:41Z",
         "stars": 8741
+      }
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "repo_id": 1491559010,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Python",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "created_at": "2026-12-10T16:25:28Z",
+        "stars": 4498
+      }
+    },
+    {
+      "full_name": "51bodila/quant-trading-math",
+      "repo_id": 1490501084,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Python",
+        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+        "created_at": "2026-12-09T22:03:13Z",
+        "stars": 3360
       }
     },
     {
@@ -1547,7 +1576,8 @@
       "full_name": "ArnasDon/wacrm",
       "repo_id": 1212568469,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-12-09",
       "meta": {
@@ -1613,20 +1643,6 @@
         "description": "Desktop launcher for guided, isolated AstrBot setup and multi-instance management. / AstrBot 图形化启动器与多实例管理工具。",
         "created_at": "2026-02-12T13:57:39Z",
         "stars": 1597
-      }
-    },
-    {
-      "full_name": "Astro-Han/karpathy-llm-wiki",
-      "repo_id": 1201775166,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-09",
-      "meta": {
-        "language": "Python",
-        "description": "Agent Skills-compatible LLM wiki for Claude Code, Cursor, and Codex. Build a Karpathy-style knowledge base from raw sources, citations, and linting.",
-        "created_at": "2026-04-05T06:17:20Z",
-        "stars": 2892
       }
     },
     {
@@ -1827,6 +1843,20 @@
         "description": "Open-source intelligence for the global theater. Track everything from the corporate/private jets of the wealthy, and spy satellites, to seismic events in one unified interface. Hook an AI agent up to have it parse through data and find previously unseen correlations. The knowledge is available to all but rarely aggregated in the open, until now.",
         "created_at": "2026-03-05T03:59:55Z",
         "stars": 11344
+      }
+    },
+    {
+      "full_name": "BigDawnGhost/wenyi",
+      "repo_id": 1269378868,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Python",
+        "description": "将被语言阻隔的作品，带到读者的语言中。Bringing literature into your language.",
+        "created_at": "2026-06-14T16:33:47Z",
+        "stars": 3039
       }
     },
     {
@@ -2574,17 +2604,17 @@
       }
     },
     {
-      "full_name": "Covex-Code/covex-neuron",
-      "repo_id": 1484743156,
+      "full_name": "CristianOlivera1/openvid",
+      "repo_id": 1154538857,
       "reasons": [
         "new_star"
       ],
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "meta": {
-        "language": "Python",
-        "description": null,
-        "created_at": "2026-12-05T14:06:06Z",
-        "stars": 2874
+        "language": "TypeScript",
+        "description": "Create professional demos and 3D mockups in seconds, directly in your browser",
+        "created_at": "2026-02-10T13:59:20Z",
+        "stars": 3076
       }
     },
     {
@@ -2621,20 +2651,6 @@
       }
     },
     {
-      "full_name": "Cyletix/CyIME",
-      "repo_id": 1381061871,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-10",
-      "meta": {
-        "language": "Kotlin",
-        "description": "CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android",
-        "created_at": "2026-09-22T07:39:33Z",
-        "stars": 2849
-      }
-    },
-    {
       "full_name": "CyrilPeng/Venera-Next",
       "repo_id": 1255817820,
       "reasons": [
@@ -2662,6 +2678,20 @@
         "description": "《搞机工具箱》Web移植版",
         "created_at": "2026-11-03T02:00:54Z",
         "stars": 1365
+      }
+    },
+    {
+      "full_name": "CzzzzzzJ/mdldm-maitian",
+      "repo_id": 1457362196,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "C",
+        "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+        "created_at": "2026-11-14T03:59:22Z",
+        "stars": 2946
       }
     },
     {
@@ -2693,7 +2723,8 @@
       "full_name": "DEEIX-AI/Winc",
       "repo_id": 1445237330,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-12-09",
       "meta": {
@@ -3554,20 +3585,6 @@
         "description": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model.",
         "created_at": "2026-06-20T17:27:16Z",
         "stars": 3131
-      }
-    },
-    {
-      "full_name": "EvanBacon/serve-sim",
-      "repo_id": 1224974361,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "The `npx serve` of Apple Simulators.",
-        "created_at": "2026-04-29T20:23:12Z",
-        "stars": 2882
       }
     },
     {
@@ -4454,6 +4471,20 @@
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
         "created_at": "2026-04-03T15:49:07Z",
         "stars": 128756
+      }
+    },
+    {
+      "full_name": "GuDong2003/xianyu-auto-reply-fix",
+      "repo_id": 1141347470,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Python",
+        "description": "闲鱼智能客服系统，支持多账号管理、AI自动回复、自动发货确认、多渠道消息通知，提供完整的 Web 管理后台",
+        "created_at": "2026-01-24T17:42:19Z",
+        "stars": 3172
       }
     },
     {
@@ -5888,6 +5919,20 @@
       }
     },
     {
+      "full_name": "KingKongRobotics/jumper",
+      "repo_id": 1391948723,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Python",
+        "description": "🦀 Jumper — an crab robot.",
+        "created_at": "2026-09-28T05:56:04Z",
+        "stars": 3342
+      }
+    },
+    {
       "full_name": "Kiterlin/anti-defensive-writing",
       "repo_id": 1277597194,
       "reasons": [
@@ -6199,20 +6244,6 @@
       "meta": {}
     },
     {
-      "full_name": "LaurieWired/tailslayer",
-      "repo_id": 1202209457,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "C++",
-        "description": "Library for reducing tail latency in RAM reads",
-        "created_at": "2026-04-05T18:37:07Z",
-        "stars": 2855
-      }
-    },
-    {
       "full_name": "LawnchairLauncher/lawnchair",
       "repo_id": 83799439,
       "reasons": [
@@ -6493,6 +6524,20 @@
       }
     },
     {
+      "full_name": "Loongphy/codex-auth",
+      "repo_id": 1154240940,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Zig",
+        "description": "A CLI tool to switch and manage Codex accounts",
+        "created_at": "2026-02-10T06:53:56Z",
+        "stars": 2914
+      }
+    },
+    {
       "full_name": "LootJunkieAzza/NVForever",
       "repo_id": 1407663999,
       "reasons": [
@@ -6674,20 +6719,6 @@
         "description": "Wallpaper Engine wallpapers on your Mac. A free, open-source app that plays scene, video and web wallpapers from the Steam Workshop. Apple silicon, macOS 15+.",
         "created_at": "2026-09-14T14:43:38Z",
         "stars": 1028
-      }
-    },
-    {
-      "full_name": "Maa-NTE/MaaNTE",
-      "repo_id": 1221600219,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-07",
-      "meta": {
-        "language": "Python",
-        "description": "MaaNTE. Nevertheless to Everless automatic assistant 异环小助手",
-        "created_at": "2026-04-26T12:42:30Z",
-        "stars": 2840
       }
     },
     {
@@ -7101,6 +7132,20 @@
       }
     },
     {
+      "full_name": "MiniMax-AI/MFlashKV",
+      "repo_id": 1484365786,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "C++",
+        "description": null,
+        "created_at": "2026-12-05T06:13:39Z",
+        "stars": 2981
+      }
+    },
+    {
       "full_name": "MiniMax-AI/MiniMax-H3",
       "repo_id": 1317041031,
       "reasons": [
@@ -7113,20 +7158,6 @@
         "description": null,
         "created_at": "2026-07-30T08:41:09Z",
         "stars": 10147
-      }
-    },
-    {
-      "full_name": "MiniMax-AI/minimax-code",
-      "repo_id": 1256070689,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-10",
-      "meta": {
-        "language": "TypeScript",
-        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-        "created_at": "2026-06-01T12:39:40Z",
-        "stars": 2880
       }
     },
     {
@@ -7409,20 +7440,6 @@
         "description": "A contract-driven gRPC regression harness for AI coding agents, with human-approved baselines. Snapshot the valid call chains of an API so an agent can look one up instead of tracing for it. gRPC today, OpenAPI next",
         "created_at": "2026-09-03T10:49:14Z",
         "stars": 1144
-      }
-    },
-    {
-      "full_name": "NORMAL-EX/LetRecovery",
-      "repo_id": 1126805411,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-06",
-      "meta": {
-        "language": "Rust",
-        "description": "一款免费开源的 Windows 系统重装工具",
-        "created_at": "2026-01-02T15:58:14Z",
-        "stars": 2898
       }
     },
     {
@@ -8010,6 +8027,15 @@
       }
     },
     {
+      "full_name": "NousResearch/hermes-agent",
+      "repo_id": 1024554267,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {}
+    },
+    {
       "full_name": "NousResearch/hermes-agent-self-evolution",
       "repo_id": 1176753219,
       "reasons": [
@@ -8094,20 +8120,6 @@
         "description": "Observal is self-hosted registry for your coding agent extensions with a built in insight engine.  Setup Observal, define the scope and share your Skills, MCPs and Agents with your peers.",
         "created_at": "2026-03-30T16:05:36Z",
         "stars": 4542
-      }
-    },
-    {
-      "full_name": "Octoday-Hub/Embodied-AI",
-      "repo_id": 1234460360,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": null,
-        "description": "「Octoday Hub 星期八具身智能生态社区」聚合论文、项目、课程、工具、数据集、招聘等资源，连接全球开发者、研究者与产业伙伴。",
-        "created_at": "2026-05-10T07:59:01Z",
-        "stars": 2868
       }
     },
     {
@@ -8355,7 +8367,8 @@
       "full_name": "OpenMinis/OpenMinis",
       "repo_id": 1220936047,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-10-19",
       "meta": {
@@ -8544,7 +8557,8 @@
       "full_name": "Osmantic/ODS",
       "repo_id": 1153579168,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-10-19",
       "meta": {
@@ -8705,6 +8719,20 @@
       "meta": {}
     },
     {
+      "full_name": "Paramchoudhary/ResumeSkills",
+      "repo_id": 1145879202,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": null,
+        "description": "A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career changers, and professionals who want Claude Code to help with resume writing, ATS optimization, interview prep, and strategic job search.",
+        "created_at": "2026-01-30T10:29:46Z",
+        "stars": 3579
+      }
+    },
+    {
       "full_name": "ParthJadhav/app-store-screenshots",
       "repo_id": 1175285052,
       "reasons": [
@@ -8761,7 +8789,8 @@
       "full_name": "PerryTS/perry",
       "repo_id": 1137306148,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-10-19",
       "meta": {
@@ -8862,20 +8891,6 @@
       "meta": {}
     },
     {
-      "full_name": "Polymarket/polymarket-cli",
-      "repo_id": 1165733654,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Rust",
-        "description": null,
-        "created_at": "2026-02-24T13:41:46Z",
-        "stars": 2882
-      }
-    },
-    {
       "full_name": "Pomerado/pomerado",
       "repo_id": 1406316534,
       "reasons": [
@@ -8926,20 +8941,6 @@
         "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
         "created_at": "2026-05-08T01:42:41Z",
         "stars": 22163
-      }
-    },
-    {
-      "full_name": "Prism-Shadow/penguin-harness",
-      "repo_id": 1305383508,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "🐧 Unified and Stable RSI Platform",
-        "created_at": "2026-07-19T03:15:21Z",
-        "stars": 2855
       }
     },
     {
@@ -9294,20 +9295,6 @@
       "meta": {}
     },
     {
-      "full_name": "RankFTW/RHI",
-      "repo_id": 1184180055,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-06",
-      "meta": {
-        "language": "C#",
-        "description": "ReShade HDR Installer",
-        "created_at": "2026-03-17T10:32:15Z",
-        "stars": 2848
-      }
-    },
-    {
       "full_name": "Ray-lea/Argus",
       "repo_id": 1415551131,
       "reasons": [
@@ -9367,20 +9354,6 @@
         "description": null,
         "created_at": "2026-02-03T18:50:36Z",
         "stars": 4365
-      }
-    },
-    {
-      "full_name": "Resinat/Resin",
-      "repo_id": 1169105159,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-08",
-      "meta": {
-        "language": "Go",
-        "description": "A high-performance proxy pool gateway. Turn massive proxy subscriptions into a stable, smart, and observable network with sticky sessions.",
-        "created_at": "2026-02-28T07:18:53Z",
-        "stars": 2880
       }
     },
     {
@@ -9487,6 +9460,20 @@
         "description": "Local-first WeChat intelligence system with a read-only CLI, Codex skills, searchable chat history, daily briefings, follow-ups and opportunity tracking.",
         "created_at": "2026-09-04T15:00:53Z",
         "stars": 2904
+      }
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "repo_id": 1488329923,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Python",
+        "description": "Curated list of awesome Claude trading resources.",
+        "created_at": "2026-12-08T10:52:45Z",
+        "stars": 4330
       }
     },
     {
@@ -9665,7 +9652,8 @@
       "full_name": "SagerNet/sing-box",
       "repo_id": 509091576,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-11-11",
       "meta": {}
@@ -9810,6 +9798,20 @@
       ],
       "first_seen": "2026-10-30",
       "meta": {}
+    },
+    {
+      "full_name": "ShinMegamiBoson/OpenPlanter",
+      "repo_id": 1162194563,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Python",
+        "description": null,
+        "created_at": "2026-02-20T01:04:23Z",
+        "stars": 2912
+      }
     },
     {
       "full_name": "Shpigford/chops",
@@ -10356,6 +10358,20 @@
       "meta": {}
     },
     {
+      "full_name": "Tencent-Hunyuan/HY-World-2.0",
+      "repo_id": 1206704534,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Python",
+        "description": "HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds",
+        "created_at": "2026-04-10T07:09:43Z",
+        "stars": 2947
+      }
+    },
+    {
       "full_name": "Tencent-Hunyuan/Hy-MT2",
       "repo_id": 1242193963,
       "reasons": [
@@ -10862,20 +10878,6 @@
         "description": null,
         "created_at": "2026-05-07T18:18:28Z",
         "stars": 5094
-      }
-    },
-    {
-      "full_name": "VRSEN/OpenSwarm",
-      "repo_id": 1208208523,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Python",
-        "description": "Claude code for everything except coding",
-        "created_at": "2026-04-12T00:58:18Z",
-        "stars": 2868
       }
     },
     {
@@ -11536,6 +11538,15 @@
       "meta": {}
     },
     {
+      "full_name": "Ylianst/MeshCentral",
+      "repo_id": 101663032,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {}
+    },
+    {
       "full_name": "YosysHQ/yosys",
       "repo_id": 7454197,
       "reasons": [
@@ -11983,20 +11994,6 @@
         "description": null,
         "created_at": "2026-01-14T12:22:38Z",
         "stars": 10839
-      }
-    },
-    {
-      "full_name": "ace-trump-tech/MindPaw",
-      "repo_id": 1249866465,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-10",
-      "meta": {
-        "language": "C++",
-        "description": "🐕 MindPaw — 基于 ESP8266 的开源桌面四足机器狗，支持语音、手势、网页遥控、豆包 AI 对话与 PAD 情感交互。可选 AI Infra 网关，适合机器人入门、嵌入式 AI、边缘 Agent 与 HRI 研究。",
-        "created_at": "2026-05-26T05:24:10Z",
-        "stars": 2839
       }
     },
     {
@@ -12960,6 +12957,15 @@
       }
     },
     {
+      "full_name": "amazon-science/chronos-forecasting",
+      "repo_id": 762224673,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {}
+    },
+    {
       "full_name": "amirh00sain/SpiderPanel",
       "repo_id": 1338563299,
       "reasons": [
@@ -13742,6 +13748,15 @@
       "meta": {}
     },
     {
+      "full_name": "apache/fluss",
+      "repo_id": 881229214,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {}
+    },
+    {
       "full_name": "apache/gravitino",
       "repo_id": 631431061,
       "reasons": [
@@ -13904,6 +13919,15 @@
         "created_at": "2026-11-11T04:27:17Z",
         "stars": 3310
       }
+    },
+    {
+      "full_name": "apify/apify-mcp-server",
+      "repo_id": 911256711,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {}
     },
     {
       "full_name": "apirrone/Open_Duck_Mini",
@@ -14936,6 +14960,15 @@
       "meta": {}
     },
     {
+      "full_name": "bex-co/bex",
+      "repo_id": 793852040,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {}
+    },
+    {
       "full_name": "bikini/exploitarium",
       "repo_id": 1277675818,
       "reasons": [
@@ -15559,20 +15592,6 @@
       "meta": {}
     },
     {
-      "full_name": "cabinetai/cabinet",
-      "repo_id": 1200101802,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "AI-first knowledge base and startup OS",
-        "created_at": "2026-04-03T03:22:23Z",
-        "stars": 2882
-      }
-    },
-    {
       "full_name": "cactus-compute/cactus",
       "repo_id": 1165361576,
       "reasons": [
@@ -15682,6 +15701,20 @@
       ],
       "first_seen": "2026-11-08",
       "meta": {}
+    },
+    {
+      "full_name": "caomaolufei/AIInfraGuide",
+      "repo_id": 1210157044,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Astro",
+        "description": "AI Infra 全栈从0入门学习资料：https://caomaolufei.github.io/AIInfraGuide/",
+        "created_at": "2026-04-14T06:24:13Z",
+        "stars": 3589
+      }
     },
     {
       "full_name": "career-ops-hq/career-ops",
@@ -15828,6 +15861,20 @@
       ],
       "first_seen": "2026-11-06",
       "meta": {}
+    },
+    {
+      "full_name": "cclank/lanshu-create-ai-presenter-video",
+      "repo_id": 1340743476,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "HTML",
+        "description": "Provider-neutral Codex Skill for producing verified AI presenter videos from a script and an authorized presenter image.",
+        "created_at": "2026-08-20T13:40:06Z",
+        "stars": 3126
+      }
     },
     {
       "full_name": "cdyforever/how-to-live-better",
@@ -15978,34 +16025,6 @@
         "description": "🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》  Huobao Drama - An AI-Powered End-to-End Short Drama Generator \"One Sentence to Complete Drama: Fully Automated from Script to Final Video\"",
         "created_at": "2026-01-05T11:38:30Z",
         "stars": 16367
-      }
-    },
-    {
-      "full_name": "chattocorp/chatto",
-      "repo_id": 1205013299,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "A fully-featured team and group chat application that you can easily selfhost.",
-        "created_at": "2026-04-08T14:50:12Z",
-        "stars": 2844
-      }
-    },
-    {
-      "full_name": "chauncygu/collection-claude-code-source-code",
-      "repo_id": 1197498386,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "🔥 A collection of the Claude Code open source",
-        "created_at": "2026-03-31T16:20:48Z",
-        "stars": 2852
       }
     },
     {
@@ -16546,20 +16565,6 @@
       }
     },
     {
-      "full_name": "codedogQBY/ReadAny",
-      "repo_id": 1166837809,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "AI-powered cross-platform e-book reader with semantic search, RAG chat, local vector store, notes, TTS, and WebDAV sync.",
-        "created_at": "2026-02-25T16:59:27Z",
-        "stars": 2832
-      }
-    },
-    {
       "full_name": "coder/coder",
       "repo_id": 440752086,
       "reasons": [
@@ -16666,6 +16671,20 @@
         "description": "Open Source version of Claude Cowork with 500+ SaaS app integrations",
         "created_at": "2026-01-13T03:14:23Z",
         "stars": 4297
+      }
+    },
+    {
+      "full_name": "compozy/compozy",
+      "repo_id": 1194256273,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Go",
+        "description": "An operating system for AI agents. The autonomous control plane for your agents: see and steer every Claude Code, Codex, and Cursor session. Always-on agents check in on their own, and you step in only when one needs you.",
+        "created_at": "2026-03-28T05:24:12Z",
+        "stars": 2943
       }
     },
     {
@@ -17103,6 +17122,15 @@
         "trending_recent"
       ],
       "first_seen": "2026-11-06",
+      "meta": {}
+    },
+    {
+      "full_name": "d2lang/d2",
+      "repo_id": 533087958,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
       "meta": {}
     },
     {
@@ -18417,6 +18445,20 @@
       "meta": {}
     },
     {
+      "full_name": "dominikmartn/nothing-design-skill",
+      "repo_id": 1198074335,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": null,
+        "description": "A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial.",
+        "created_at": "2026-04-01T05:18:24Z",
+        "stars": 2933
+      }
+    },
+    {
       "full_name": "dontbesilent2025/dbskill",
       "repo_id": 1187377394,
       "reasons": [
@@ -18998,18 +19040,13 @@
       }
     },
     {
-      "full_name": "elementalsouls/Claude-OSINT",
-      "repo_id": 1221922293,
+      "full_name": "elie222/inbox-zero",
+      "repo_id": 665613753,
       "reasons": [
-        "new_star"
+        "trending_recent"
       ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Python",
-        "description": "8 Claude skills · 100+ recon capabilities · 80 secret-regex patterns · 80+ dorks · 9 read-only credential validators · 27 attack-path templates · ~10,000 lines of structured tradecraft. Drop-in SKILL.md files that turn Claude into a god-mode external recon operator for authorized red-team and bug-bounty engagements.",
-        "created_at": "2026-04-26T21:09:56Z",
-        "stars": 2829
-      }
+      "first_seen": "2026-12-11",
+      "meta": {}
     },
     {
       "full_name": "elie222/rakazo",
@@ -19205,20 +19242,6 @@
       ],
       "first_seen": "2026-10-26",
       "meta": {}
-    },
-    {
-      "full_name": "eooce/python-ws",
-      "repo_id": 1163821468,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Python",
-        "description": "build vless / trojan /shadowsocks  proxies on python server,no need core",
-        "created_at": "2026-02-22T07:42:15Z",
-        "stars": 2860
-      }
     },
     {
       "full_name": "epiral/bb-browser",
@@ -19642,6 +19665,15 @@
       }
     },
     {
+      "full_name": "f3d-app/f3d",
+      "repo_id": 241178673,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {}
+    },
+    {
       "full_name": "fabio-rovai/open-ontologies",
       "repo_id": 1176678872,
       "reasons": [
@@ -19682,6 +19714,20 @@
         "description": "Open source SDK to build Muse gadgets",
         "created_at": "2026-10-02T18:21:23Z",
         "stars": 3035
+      }
+    },
+    {
+      "full_name": "facebookresearch/HyperAgents",
+      "repo_id": 1186494013,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Python",
+        "description": "Self-referential self-improving agents that can optimize for any computable task",
+        "created_at": "2026-03-19T17:24:07Z",
+        "stars": 2971
       }
     },
     {
@@ -19882,20 +19928,6 @@
         "description": "Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a coding agent.",
         "created_at": "2026-09-26T05:35:17Z",
         "stars": 2686
-      }
-    },
-    {
-      "full_name": "felinics/Memoh",
-      "repo_id": 1132664039,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-10",
-      "meta": {
-        "language": "Go",
-        "description": "✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.  You can bring your own key, or host your coding agent like Claude Code, Codex and so on.",
-        "created_at": "2026-01-12T09:27:39Z",
-        "stars": 2843
       }
     },
     {
@@ -20181,6 +20213,15 @@
         "trending_recent"
       ],
       "first_seen": "2026-11-08",
+      "meta": {}
+    },
+    {
+      "full_name": "forcedotcom/sf-skills",
+      "repo_id": 1091890109,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
       "meta": {}
     },
     {
@@ -20735,20 +20776,6 @@
       "meta": {}
     },
     {
-      "full_name": "github/copilot-cli-for-beginners",
-      "repo_id": 1150105392,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Tape",
-        "description": "Learn how to get started using the GitHub Copilot CLI!",
-        "created_at": "2026-02-04T22:15:07Z",
-        "stars": 2891
-      }
-    },
-    {
       "full_name": "github/copilot-sdk",
       "repo_id": 1133883850,
       "reasons": [
@@ -20873,20 +20900,6 @@
       }
     },
     {
-      "full_name": "glincker/thesvg",
-      "repo_id": 1175458728,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "7,400+ brand SVG icons for developers. Tree-shakeable, typed, open source. npm i thesvg",
-        "created_at": "2026-03-07T18:34:08Z",
-        "stars": 2865
-      }
-    },
-    {
       "full_name": "gloom-sh/gloomberb",
       "repo_id": 1191195886,
       "reasons": [
@@ -20996,6 +21009,15 @@
         "fast_riser"
       ],
       "first_seen": "2026-10-19",
+      "meta": {}
+    },
+    {
+      "full_name": "golangci/golangci-lint",
+      "repo_id": 132145189,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
       "meta": {}
     },
     {
@@ -21128,7 +21150,8 @@
       "full_name": "google-gemini/gemini-skills",
       "repo_id": 1151113612,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-10-19",
       "meta": {
@@ -21281,6 +21304,15 @@
         "trending_recent"
       ],
       "first_seen": "2026-10-26",
+      "meta": {}
+    },
+    {
+      "full_name": "google/comprehensive-rust",
+      "repo_id": 580836813,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
       "meta": {}
     },
     {
@@ -21704,20 +21736,6 @@
       }
     },
     {
-      "full_name": "guillermolg00/morphicons",
-      "repo_id": 1319103484,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "Any icon morphs into any other — universal morphing for stroke-based icons with spring physics. Zero dependencies, ~7 KB gzip.",
-        "created_at": "2026-08-01T08:15:09Z",
-        "stars": 2878
-      }
-    },
-    {
       "full_name": "guohuiyuan/go-music-dl",
       "repo_id": 1136941149,
       "reasons": [
@@ -21745,6 +21763,15 @@
         "created_at": "2026-04-12T16:53:42Z",
         "stars": 5024
       }
+    },
+    {
+      "full_name": "guoyue2010/lxmusic-",
+      "repo_id": 878927137,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {}
     },
     {
       "full_name": "h4ckf0r0day/obscura",
@@ -21958,6 +21985,15 @@
         "trending_recent"
       ],
       "first_seen": "2026-10-22",
+      "meta": {}
+    },
+    {
+      "full_name": "hatchet-dev/hatchet",
+      "repo_id": 732124850,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
       "meta": {}
     },
     {
@@ -22353,6 +22389,15 @@
       "meta": {}
     },
     {
+      "full_name": "honojs/hono",
+      "repo_id": 438384984,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {}
+    },
+    {
       "full_name": "hoowhoami/EchoMusic",
       "repo_id": 1149419148,
       "reasons": [
@@ -22582,7 +22627,8 @@
       "full_name": "hummingbot/hummingbot",
       "repo_id": 179163124,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-11-11",
       "meta": {}
@@ -22723,20 +22769,6 @@
       }
     },
     {
-      "full_name": "iart-ai/motion-skills",
-      "repo_id": 1276940779,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-10",
-      "meta": {
-        "language": "JavaScript",
-        "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
-        "created_at": "2026-06-22T12:40:08Z",
-        "stars": 2888
-      }
-    },
-    {
       "full_name": "iausfkniogt/knfr",
       "repo_id": 1203185600,
       "reasons": [
@@ -22780,20 +22812,6 @@
       }
     },
     {
-      "full_name": "ideogram-oss/ideogram4",
-      "repo_id": 1252526989,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Python",
-        "description": "Ideogram 4: Open image model at the forefront of design",
-        "created_at": "2026-05-28T15:56:47Z",
-        "stars": 2890
-      }
-    },
-    {
       "full_name": "ifixai-ai/iFixAi",
       "repo_id": 1222527844,
       "reasons": [
@@ -22820,6 +22838,20 @@
         "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.",
         "created_at": "2026-03-11T12:17:05Z",
         "stars": 5250
+      }
+    },
+    {
+      "full_name": "igawa6/peanuts-native",
+      "repo_id": 1455347876,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "C",
+        "description": null,
+        "created_at": "2026-11-12T13:35:31Z",
+        "stars": 3047
       }
     },
     {
@@ -22927,7 +22959,8 @@
       "full_name": "imputnet/helium",
       "repo_id": 933197458,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-10-26",
       "meta": {}
@@ -22944,20 +22977,6 @@
         "description": "公众号内容全流程 Skill，从热点抓取到微信草稿箱，一句话跑完整条内容管道",
         "created_at": "2026-03-26T14:18:54Z",
         "stars": 3486
-      }
-    },
-    {
-      "full_name": "imsai-sh/zhuzhiliao",
-      "repo_id": 1319484586,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "HTML",
-        "description": "竹知了 —— 一转就哇哇叫的传统玩具，Web 模拟版。零依赖单文件，真实录音采样，移动端优先。",
-        "created_at": "2026-08-01T17:20:54Z",
-        "stars": 2883
       }
     },
     {
@@ -23154,20 +23173,6 @@
       ],
       "first_seen": "2026-10-27",
       "meta": {}
-    },
-    {
-      "full_name": "isaac-btw/AmericasLauncher",
-      "repo_id": 1471654666,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-10",
-      "meta": {
-        "language": "C#",
-        "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
-        "created_at": "2026-11-25T11:02:41Z",
-        "stars": 2895
-      }
     },
     {
       "full_name": "isjiamu/gzh-design-skill",
@@ -23711,20 +23716,6 @@
       "meta": {}
     },
     {
-      "full_name": "jingyaogong/minimind-o",
-      "repo_id": 1226182842,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-10",
-      "meta": {
-        "language": "Python",
-        "description": "🎙️ A 0.1B Omni model trained from scratch, capable of listening, speaking, and seeing!",
-        "created_at": "2026-05-01T04:20:16Z",
-        "stars": 2839
-      }
-    },
-    {
       "full_name": "jishenghua/jshERP",
       "repo_id": 68675293,
       "reasons": [
@@ -23889,7 +23880,8 @@
       "full_name": "juanfont/headscale",
       "repo_id": 273871859,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-09",
       "meta": {}
@@ -25485,20 +25477,6 @@
       }
     },
     {
-      "full_name": "littledivy/mimic",
-      "repo_id": 1298890549,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Python",
-        "description": "Intercept any app, then call it from Python like a library",
-        "created_at": "2026-07-13T05:13:00Z",
-        "stars": 2861
-      }
-    },
-    {
       "full_name": "liustack/modlens",
       "repo_id": 1163808211,
       "reasons": [
@@ -26044,7 +26022,8 @@
       "full_name": "majidmanzarpour/threejs-game-skills",
       "repo_id": 1268895491,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-12-09",
       "meta": {
@@ -26107,6 +26086,15 @@
         "created_at": "2026-04-20T03:35:59Z",
         "stars": 5276
       }
+    },
+    {
+      "full_name": "man-group/ArcticDB",
+      "repo_id": 564689243,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {}
     },
     {
       "full_name": "man15h/tellyscope",
@@ -26183,7 +26171,8 @@
       "full_name": "margbug01/MyDouyin",
       "repo_id": 1458965512,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-12-09",
       "meta": {
@@ -26287,7 +26276,8 @@
       "full_name": "matthart1983/netwatch",
       "repo_id": 1158138526,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-10-19",
       "meta": {
@@ -27016,20 +27006,6 @@
       "meta": {}
     },
     {
-      "full_name": "microsoft/pg_durable",
-      "repo_id": 1157361127,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Rust",
-        "description": "PostgreSQL in-database durable execution",
-        "created_at": "2026-02-13T18:21:46Z",
-        "stars": 2838
-      }
-    },
-    {
       "full_name": "microsoft/playwright",
       "repo_id": 221981891,
       "reasons": [
@@ -27507,20 +27483,6 @@
       ],
       "first_seen": "2026-10-27",
       "meta": {}
-    },
-    {
-      "full_name": "moltis-org/moltis",
-      "repo_id": 1145420469,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Rust",
-        "description": "A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on your hardware.",
-        "created_at": "2026-01-29T19:36:31Z",
-        "stars": 2900
-      }
     },
     {
       "full_name": "momenbasel/PureMac",
@@ -28190,7 +28152,8 @@
       "full_name": "netease-youdao/LobsterAI",
       "repo_id": 1156137396,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-10-19",
       "meta": {
@@ -29244,20 +29207,6 @@
       }
     },
     {
-      "full_name": "op7418/Claude-to-IM-skill",
-      "repo_id": 1173427820,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "Bridge Claude Code / Codex to IM platforms — chat with AI coding agents from Telegram, Discord, or Feishu/Lark.",
-        "created_at": "2026-03-05T11:00:16Z",
-        "stars": 2892
-      }
-    },
-    {
       "full_name": "op7418/CodePilot",
       "repo_id": 1151411061,
       "reasons": [
@@ -29417,6 +29366,15 @@
       }
     },
     {
+      "full_name": "open-metadata/OpenMetadata",
+      "repo_id": 391740664,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {}
+    },
+    {
       "full_name": "open-multi-agent/open-multi-agent",
       "repo_id": 1197656406,
       "reasons": [
@@ -29529,7 +29487,8 @@
       "full_name": "openBitFun/OpenBitFun",
       "repo_id": 1147866277,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-11-10",
       "meta": {
@@ -29679,20 +29638,6 @@
         "description": "OpenAI Plugins",
         "created_at": "2026-03-04T21:52:32Z",
         "stars": 7502
-      }
-    },
-    {
-      "full_name": "openai/privacy-filter",
-      "repo_id": 1213917906,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-10",
-      "meta": {
-        "language": "Python",
-        "description": "OpenAI Privacy Filter",
-        "created_at": "2026-04-17T22:49:09Z",
-        "stars": 2835
       }
     },
     {
@@ -30734,20 +30679,6 @@
         "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
         "created_at": "2026-03-01T23:33:44Z",
         "stars": 27202
-      }
-    },
-    {
-      "full_name": "physical-superintelligence-lab/Psi0",
-      "repo_id": 1168887575,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Python",
-        "description": "[RSS'26] Welcome to Psi-Zero, a Humanoid VLA towards Universal Humanoid Intelligence.",
-        "created_at": "2026-02-27T22:59:26Z",
-        "stars": 2865
       }
     },
     {
@@ -31816,6 +31747,15 @@
       "meta": {}
     },
     {
+      "full_name": "researchxxl/syncthing-android",
+      "repo_id": 1085822531,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {}
+    },
+    {
       "full_name": "revfactory/harness",
       "repo_id": 1193082155,
       "reasons": [
@@ -32136,6 +32076,20 @@
       ],
       "first_seen": "2026-12-08",
       "meta": {}
+    },
+    {
+      "full_name": "runkids/skillshare",
+      "repo_id": 1134144797,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Go",
+        "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+        "created_at": "2026-01-14T10:07:46Z",
+        "stars": 3685
+      }
     },
     {
       "full_name": "rushiranpise/Shizuku-Next",
@@ -33036,6 +32990,15 @@
       "meta": {}
     },
     {
+      "full_name": "simplefoc/Arduino-FOC",
+      "repo_id": 173681491,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {}
+    },
+    {
       "full_name": "simplexai-labs/linger",
       "repo_id": 1452175380,
       "reasons": [
@@ -33128,6 +33091,20 @@
       "meta": {}
     },
     {
+      "full_name": "skuza-oss/vodka",
+      "repo_id": 1486230957,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "HLSL",
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+        "created_at": "2026-12-06T21:12:44Z",
+        "stars": 3019
+      }
+    },
+    {
       "full_name": "skyhook-io/radar",
       "repo_id": 1137865761,
       "reasons": [
@@ -33182,20 +33159,6 @@
       ],
       "first_seen": "2026-11-08",
       "meta": {}
-    },
-    {
-      "full_name": "slowmist/openclaw-security-practice-guide",
-      "repo_id": 1170475068,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Shell",
-        "description": "This guide is designed for OpenClaw itself (Agent-facing), not as a traditional human-only hardening checklist.",
-        "created_at": "2026-03-02T06:52:52Z",
-        "stars": 2850
-      }
     },
     {
       "full_name": "slvDev/esp32-ai",
@@ -33254,20 +33217,6 @@
       ],
       "first_seen": "2026-11-11",
       "meta": {}
-    },
-    {
-      "full_name": "snapotter-hq/SnapOtter",
-      "repo_id": 1195367387,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "Open-source, self-hosted file-processing tool. Convert, compress, OCR, transcribe & run local AI across image, video, audio, PDF & documents, via UI, REST API & pipelines. Your files never leave your network.",
-        "created_at": "2026-03-29T15:33:21Z",
-        "stars": 2829
-      }
     },
     {
       "full_name": "snarktank/ralph",
@@ -33350,6 +33299,20 @@
         "description": "Seedance 2.0 prompt skill，使用该Skill生成Seedance 2.0 视频提示词",
         "created_at": "2026-02-12T15:51:05Z",
         "stars": 2944
+      }
+    },
+    {
+      "full_name": "songloft-org/songloft",
+      "repo_id": 1151210358,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Go",
+        "description": "🎵 插件化、无广告的免费音乐服务器",
+        "created_at": "2026-02-06T07:20:42Z",
+        "stars": 2903
       }
     },
     {
@@ -33933,20 +33896,6 @@
       "meta": {}
     },
     {
-      "full_name": "supabase/agent-skills",
-      "repo_id": 1135501937,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "Agent Skills to help developers using AI agents with Supabase",
-        "created_at": "2026-01-16T07:28:01Z",
-        "stars": 2882
-      }
-    },
-    {
       "full_name": "supabase/supabase",
       "repo_id": 214587193,
       "reasons": [
@@ -34099,20 +34048,6 @@
         "description": "The agent skills I use every day. Works with Claude Code and Codex.",
         "created_at": "2026-10-24T05:00:20Z",
         "stars": 1705
-      }
-    },
-    {
-      "full_name": "t4t5/omdrop-owl",
-      "repo_id": 1409860044,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Shell",
-        "description": "airdrop for non-apple devices",
-        "created_at": "2026-10-08T06:38:33Z",
-        "stars": 2874
       }
     },
     {
@@ -35363,20 +35298,6 @@
       }
     },
     {
-      "full_name": "twostraws/Swift-Agent-Skills",
-      "repo_id": 1178985852,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": null,
-        "description": "A curated directory of open-source AI agent skills for Swift and Apple platform development.",
-        "created_at": "2026-03-11T15:13:01Z",
-        "stars": 2891
-      }
-    },
-    {
       "full_name": "twostraws/SwiftUI-Agent-Skill",
       "repo_id": 1173845549,
       "reasons": [
@@ -35440,6 +35361,20 @@
         "description": "A compact monospace neo-grotesque font designed for developers (and adventurers).",
         "created_at": "2026-03-28T02:22:22Z",
         "stars": 1283
+      }
+    },
+    {
+      "full_name": "ubugfkrn/infg",
+      "repo_id": 1203185600,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": null,
+        "description": "Lightweight command-line utility for managing local development environments and automating repetitive workspace tasks",
+        "created_at": "2026-04-06T20:02:21Z",
+        "stars": 4770
       }
     },
     {
@@ -35785,6 +35720,20 @@
       }
     },
     {
+      "full_name": "vava-nessa/free-coding-models",
+      "repo_id": 1162971794,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "HTML",
+        "description": "Find, benchmark and install in CLI 170+ FREE coding LLM models across 15+ providers in real time",
+        "created_at": "2026-02-20T23:12:50Z",
+        "stars": 2991
+      }
+    },
+    {
       "full_name": "vectorize-io/hindsight",
       "repo_id": 1086419061,
       "reasons": [
@@ -35989,20 +35938,6 @@
       }
     },
     {
-      "full_name": "vercel-labs/vgpu",
-      "repo_id": 1230165564,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-09",
-      "meta": {
-        "language": "TypeScript",
-        "description": "Modular cross-runtime WebGPU library for shaders, 3D scenes, GPU tensors, neural networks, and math viz",
-        "created_at": "2026-05-05T18:36:04Z",
-        "stars": 2864
-      }
-    },
-    {
       "full_name": "vercel-labs/wterm",
       "repo_id": 1210579186,
       "reasons": [
@@ -36139,7 +36074,8 @@
       "full_name": "vinta/awesome-python",
       "repo_id": 21289110,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-09",
       "meta": {}
@@ -36157,20 +36093,6 @@
         "description": "这是 mattpocock/skills 的简体中文本地化版本。",
         "created_at": "2026-04-28T09:21:14Z",
         "stars": 5083
-      }
-    },
-    {
-      "full_name": "vinzdg/codenotch",
-      "repo_id": 1358295353,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Swift",
-        "description": "A macOS app that pins usage limits from Claude Code, Cursor, Codex, and Antigravity to a screen edge.",
-        "created_at": "2026-09-05T14:55:35Z",
-        "stars": 2861
       }
     },
     {
@@ -36669,7 +36591,8 @@
       "full_name": "weave-os/router",
       "repo_id": 1222789989,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-10-19",
       "meta": {
@@ -37470,20 +37393,6 @@
       }
     },
     {
-      "full_name": "yaklang/hack-skills",
-      "repo_id": 1204024367,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-09",
-      "meta": {
-        "language": "CSS",
-        "description": "Helping AI Agent become an awesome practical hacker!",
-        "created_at": "2026-04-07T16:06:51Z",
-        "stars": 2850
-      }
-    },
-    {
       "full_name": "yamadashy/repomix",
       "repo_id": 828119367,
       "reasons": [
@@ -38105,20 +38014,6 @@
       }
     },
     {
-      "full_name": "zarazhangrui/lark-coding-agent-bridge",
-      "repo_id": 1239159840,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-10",
-      "meta": {
-        "language": "TypeScript",
-        "description": "Bot that bridges Feishu/Lark messenger with a local Claude Code or Codex CLI. Streaming cards, per-chat sessions, multiple workspaces",
-        "created_at": "2026-05-14T20:26:46Z",
-        "stars": 2897
-      }
-    },
-    {
       "full_name": "zc-zhangchen/any-auto-register",
       "repo_id": 1188690956,
       "reasons": [
@@ -38154,6 +38049,15 @@
         "trending_recent"
       ],
       "first_seen": "2026-10-19",
+      "meta": {}
+    },
+    {
+      "full_name": "zed-industries/gpui",
+      "repo_id": 505576546,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2026-12-11",
       "meta": {}
     },
     {
@@ -38528,6 +38432,20 @@
       }
     },
     {
+      "full_name": "zilliztech/memsearch",
+      "repo_id": 1153190876,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Python",
+        "description": "A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.",
+        "created_at": "2026-02-09T02:29:16Z",
+        "stars": 3041
+      }
+    },
+    {
       "full_name": "zitadel/zitadel",
       "repo_id": 247714750,
       "reasons": [
@@ -38563,6 +38481,20 @@
         "description": "Build AI teams, not just agents. Hard rails, soft power, shared mission.",
         "created_at": "2026-03-12T09:14:51Z",
         "stars": 3458
+      }
+    },
+    {
+      "full_name": "zubair-trabzada/ai-marketing-claude",
+      "repo_id": 1170303612,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2026-12-11",
+      "meta": {
+        "language": "Python",
+        "description": "AI Marketing Suite for Claude Code. 15 marketing skills with parallel subagents — audit any website, generate copy, email sequences, ad campaigns, content calendars, competitive intelligence, and client-ready PDF reports.",
+        "created_at": "2026-03-02T01:09:47Z",
+        "stars": 3016
       }
     },
     {
@@ -38610,20 +38542,6 @@
         "description": "Local-first search across your workspace, built for humans and AI agents.",
         "created_at": "2026-07-10T02:58:07Z",
         "stars": 4120
-      }
-    },
-    {
-      "full_name": "zzet/gortex",
-      "repo_id": 1202875287,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-06",
-      "meta": {
-        "language": "Go",
-        "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
-        "created_at": "2026-04-06T13:47:15Z",
-        "stars": 2854
       }
     },
     {
