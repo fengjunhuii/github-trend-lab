@@ -8,7 +8,8 @@
 引擎：
 - rest：逐仓 GET /repos/{owner}/{repo}，池 <=3000 时用量安全（<5000/h 的 60%）
 - graphql：阶段2实现（100 仓/请求），池超过阈值时此处给出明确告警
-- 404（改名/删除）：跳过并记录，条目暂留池中（阶段2加 N 次连续 404 清理）
+- 不可用仓（404 改名/删除、403 官方封锁、451 法律封锁）：跳过并记录，条目暂留池中
+  （阶段2加 N 次连续不可用清理）；封锁类若不跳过会杀死整次日报运行（12-16/12-21 事故）
 """
 
 from __future__ import annotations
@@ -22,6 +23,14 @@ from . import storage
 from .ghclient import GitHubClient
 
 log = logging.getLogger(__name__)
+
+
+def _repo_blocked(resp: httpx.Response) -> bool:
+    """官方封锁仓（ToS/滥用）返回 403 且 body 带 block 字段；其余 403 仍视为致命。"""
+    try:
+        return "block" in resp.json()
+    except ValueError:
+        return False
 
 
 def to_row(day: date, repo: dict, d1: int | None) -> dict:
@@ -84,9 +93,11 @@ def collect_snapshots(
             repo = client.get_repo(name)
         except httpx.HTTPStatusError as exc:
             status = exc.response.status_code
-            if status == 404:
-                log.warning("[%d/%d] 仓库不存在(改名/删除?)，跳过: %s", i, total, name)
-                failed.append((name, 404))
+            blocked = status == 451 or (status == 403 and _repo_blocked(exc.response))
+            if status == 404 or blocked:
+                reason = "官方封锁" if blocked else "不存在(改名/删除?)"
+                log.warning("[%d/%d] 仓库不可用(%s)，跳过: %s", i, total, reason, name)
+                failed.append((name, status))
                 continue
             raise
         # repo_id 回填（trending_recent 入池时未知）
