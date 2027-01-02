@@ -1,14 +1,14 @@
 {
   "schema_v": 1,
-  "updated_at": "2027-01-01T10:07:38+00:00",
+  "updated_at": "2027-01-02T09:29:56+00:00",
   "stats": {
     "total": 3000,
     "by_first_reason": {
-      "new_star": 1836,
-      "trending_recent": 1160,
+      "new_star": 1819,
+      "trending_recent": 1177,
       "fast_riser": 4
     },
-    "dropped": 3303
+    "dropped": 3349
   },
   "repos": [
     {
@@ -69,7 +69,8 @@
       "full_name": "0x4m4/hexstrike-ai",
       "repo_id": 1017550802,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-31",
       "meta": {}
@@ -126,6 +127,20 @@
       }
     },
     {
+      "full_name": "0xShug0/audio.cpp",
+      "repo_id": 1278235302,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "C++",
+        "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
+        "created_at": "2026-06-23T15:40:46Z",
+        "stars": 5295
+      }
+    },
+    {
       "full_name": "0xsline/OpenChatCut",
       "repo_id": 1301135370,
       "reasons": [
@@ -137,20 +152,6 @@
         "description": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
         "created_at": "2026-07-15T02:49:42Z",
         "stars": 3952
-      }
-    },
-    {
-      "full_name": "1186258278/OpenClawChineseTranslation",
-      "repo_id": 1145977416,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "JavaScript",
-        "description": "🦞 OpenClaw (Clawdbot/Moltbot) 汉化版 - 开源个人 AI 助手中文版 | Claude/ChatGPT LLM 接入 | WhatsApp/Telegram/Discord 多平台 | 每小时自动同步 | CLI + Dashboard 全中文 | 全流程搭建教程，以及排错指南！",
-        "created_at": "2026-01-30T13:12:57Z",
-        "stars": 3790
       }
     },
     {
@@ -406,6 +407,15 @@
       "meta": {}
     },
     {
+      "full_name": "7h30th3r0n3/Evil-M5Project",
+      "repo_id": 734739273,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {}
+    },
+    {
       "full_name": "88lin/workbuddy-auto-signin",
       "repo_id": 1338741785,
       "reasons": [
@@ -419,6 +429,15 @@
         "created_at": "2026-08-18T18:53:38Z",
         "stars": 1417
       }
+    },
+    {
+      "full_name": "89luca89/distrobox",
+      "repo_id": 429485913,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {}
     },
     {
       "full_name": "9bie/php2shell-bypass-aslr-exp",
@@ -1160,6 +1179,15 @@
       }
     },
     {
+      "full_name": "Akkudoktor-EOS/EOS",
+      "repo_id": 758458104,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {}
+    },
+    {
       "full_name": "Akshayykadam/PixelBoard",
       "repo_id": 1373922460,
       "reasons": [
@@ -1251,18 +1279,13 @@
       }
     },
     {
-      "full_name": "Alisa0808/vox-director",
-      "repo_id": 1296647613,
+      "full_name": "AlexxIT/go2rtc",
+      "repo_id": 526081371,
       "reasons": [
-        "new_star"
+        "trending_recent"
       ],
-      "first_seen": "2027-01-01",
-      "meta": {
-        "language": "Python",
-        "description": "Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.",
-        "created_at": "2026-07-10T15:32:05Z",
-        "stars": 3859
-      }
+      "first_seen": "2027-01-02",
+      "meta": {}
     },
     {
       "full_name": "Alishahryar1/free-claude-code",
@@ -1500,6 +1523,20 @@
         "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
         "created_at": "2026-05-24T10:10:36Z",
         "stars": 23776
+      }
+    },
+    {
+      "full_name": "Ar9av/obsidian-wiki",
+      "repo_id": 1202549948,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Python",
+        "description": "Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents",
+        "created_at": "2026-04-06T06:20:10Z",
+        "stars": 4232
       }
     },
     {
@@ -1741,6 +1778,20 @@
       ],
       "first_seen": "2026-10-19",
       "meta": {}
+    },
+    {
+      "full_name": "AvdLee/SwiftUI-Agent-Skill",
+      "repo_id": 1139114532,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Python",
+        "description": "Add expert SwiftUI Best Practices guidance to your AI coding tool (Agent Skills open format).",
+        "created_at": "2026-01-21T14:42:30Z",
+        "stars": 4009
+      }
     },
     {
       "full_name": "Awakenchan/LanternEngine",
@@ -2029,7 +2080,8 @@
       "full_name": "BurntSushi/ripgrep",
       "repo_id": 53631945,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-09",
       "meta": {}
@@ -2166,7 +2218,8 @@
       "full_name": "CherryHQ/cherry-studio",
       "repo_id": 805155266,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-31",
       "meta": {}
@@ -2629,7 +2682,8 @@
       "full_name": "Cyletix/CyIME",
       "repo_id": 1381061871,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-12-30",
       "meta": {
@@ -3049,6 +3103,20 @@
         "description": "An app to monitor the (Codex) situation",
         "created_at": "2026-01-11T07:56:35Z",
         "stars": 4348
+      }
+    },
+    {
+      "full_name": "DingTalk-Real-AI/dingtalk-workspace-cli",
+      "repo_id": 1187709537,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Go",
+        "description": "DingTalk Workspace is an officially open-sourced cross-platform CLI tool from DingTalk. It unifies DingTalk’s full suite of product capabilities into a single package, is designed for both human users and AI agent scenarios.",
+        "created_at": "2026-03-21T03:51:00Z",
+        "stars": 4416
       }
     },
     {
@@ -3804,20 +3872,6 @@
       "meta": {}
     },
     {
-      "full_name": "FireRedTeam/FireRed-OpenStoryline",
-      "repo_id": 1152159038,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2027-01-01",
-      "meta": {
-        "language": "Python",
-        "description": "FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven directing through natural language interaction, LLM-powered planning, and precise tool orchestration. It facilitates transparent, human-in-the-loop creation with reusable Style Skills for consistent, professional storytelling.",
-        "created_at": "2026-02-07T13:03:57Z",
-        "stars": 3878
-      }
-    },
-    {
       "full_name": "Fission-AI/OpenSpec",
       "repo_id": 1032459340,
       "reasons": [
@@ -3980,20 +4034,6 @@
         "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
         "created_at": "2026-10-15T10:11:39Z",
         "stars": 3711
-      }
-    },
-    {
-      "full_name": "FoundZiGu/GuJumpgate",
-      "repo_id": 1243496690,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "JavaScript",
-        "description": null,
-        "created_at": "2026-05-19T11:52:52Z",
-        "stars": 3881
       }
     },
     {
@@ -4304,6 +4344,20 @@
       "meta": {}
     },
     {
+      "full_name": "GitFrog1111/OpenWhip",
+      "repo_id": 1201093350,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "HTML",
+        "description": null,
+        "created_at": "2026-04-04T07:44:55Z",
+        "stars": 3919
+      }
+    },
+    {
       "full_name": "GitHubSecurityLab/gh-secure",
       "repo_id": 1285405925,
       "reasons": [
@@ -4311,20 +4365,6 @@
       ],
       "first_seen": "2026-12-12",
       "meta": {}
-    },
-    {
-      "full_name": "Gloridust/WechatOnCloud",
-      "repo_id": 1253077206,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "云微WOC，云微信，自由连接",
-        "created_at": "2026-05-29T06:14:13Z",
-        "stars": 3865
-      }
     },
     {
       "full_name": "Goblinmine/homelab-diagram",
@@ -4492,6 +4532,15 @@
         "created_at": "2026-08-27T11:28:44Z",
         "stars": 4178
       }
+    },
+    {
+      "full_name": "HKUDS/AI-Trader",
+      "repo_id": 1081891045,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {}
     },
     {
       "full_name": "HKUDS/AgentPilot",
@@ -4896,20 +4945,6 @@
       }
     },
     {
-      "full_name": "HughYau/qiushi-skill",
-      "repo_id": 1191520000,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "JavaScript",
-        "description": "Qiushi-Skill: Build agents that investigate first, focus on the main contradiction, validate in practice, and keep pushing until the work is actually done. 求是Skill——从经典唯物辩证法与实践哲学中提炼出一条总原则和九大方法论工具武装AI大脑。",
-        "created_at": "2026-03-25T10:24:01Z",
-        "stars": 3819
-      }
-    },
-    {
       "full_name": "HuhDept/WinRust",
       "repo_id": 1461522454,
       "reasons": [
@@ -4985,20 +5020,6 @@
         "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
         "created_at": "2026-11-15T11:16:46Z",
         "stars": 7519
-      }
-    },
-    {
-      "full_name": "Hypostasis-Cat/HypoMux",
-      "repo_id": 1265875050,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Go",
-        "description": "CN Windows 多网卡聚合与网络加速工具。一键融合有线、Wi-Fi、热点等连接，实现多路径传输与智能流量调度。 EN Windows multi-NIC network accelerator. Combine Ethernet, Wi-Fi, hotspots and more for multi-path transmission and smart traffic routing.",
-        "created_at": "2026-06-11T06:38:43Z",
-        "stars": 3845
       }
     },
     {
@@ -5372,20 +5393,6 @@
         "description": "High-crafted UI libraries for AI agents: Border beam, Orbs, Metal, Gooey, Voice, Image, Avatar bots",
         "created_at": "2026-04-12T17:27:34Z",
         "stars": 4348
-      }
-    },
-    {
-      "full_name": "Jakubantalik/thinking-orbs",
-      "repo_id": 1307383231,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "Dotted thought-orb loading indicators for AI & agent UIs, 9 tuned types, two sizes, auto dark/light",
-        "created_at": "2026-07-21T07:01:53Z",
-        "stars": 3788
       }
     },
     {
@@ -5781,20 +5788,6 @@
         "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
         "created_at": "2026-10-20T17:30:35Z",
         "stars": 4084
-      }
-    },
-    {
-      "full_name": "Keychron/Keychron-Keyboards-Hardware-Design",
-      "repo_id": 1200994191,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": null,
-        "description": "Industrial design files for Keychron keyboards and mice. 100+ models with CAD assets in STEP, DXF, DWG, and PDF. Source-available, with commercial use allowed for original compatible accessories within the license terms.",
-        "created_at": "2026-04-04T04:28:32Z",
-        "stars": 3788
       }
     },
     {
@@ -7277,6 +7270,20 @@
       }
     },
     {
+      "full_name": "Mouseww/anything-analyzer",
+      "repo_id": 1208430144,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "TypeScript",
+        "description": "全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration",
+        "created_at": "2026-04-12T09:12:57Z",
+        "stars": 4062
+      }
+    },
+    {
       "full_name": "MuntashirAkon/AppManager",
       "repo_id": 268006778,
       "reasons": [
@@ -7472,7 +7479,8 @@
       "full_name": "NVIDIA/SkillEvaluator",
       "repo_id": 1278676884,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-12-07",
       "meta": {
@@ -7518,6 +7526,20 @@
       "meta": {}
     },
     {
+      "full_name": "NVIDIA/cuda-rust",
+      "repo_id": 1218231004,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Rust",
+        "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
+        "created_at": "2026-04-22T17:03:09Z",
+        "stars": 4519
+      }
+    },
+    {
       "full_name": "NVIDIA/cutlass",
       "repo_id": 112542515,
       "reasons": [
@@ -7557,6 +7579,20 @@
         "description": "PersonaPlex code.",
         "created_at": "2026-01-05T19:10:35Z",
         "stars": 11232
+      }
+    },
+    {
+      "full_name": "NVIDIA/skills",
+      "repo_id": 1167034425,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Python",
+        "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
+        "created_at": "2026-02-25T21:54:05Z",
+        "stars": 4692
       }
     },
     {
@@ -7775,6 +7811,20 @@
       "meta": {}
     },
     {
+      "full_name": "Netw0rkNoob/VulnClaw",
+      "repo_id": 1214349536,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Python",
+        "description": "基于 AI Agent + MCP 工具链 + 渗透 Skill 编排， 配合大语言模型， 自然语言输入 → 自动完成「信息收集 → 漏洞发现 → 漏洞利用 → 报告生成」全流程。",
+        "created_at": "2026-04-18T13:02:17Z",
+        "stars": 4140
+      }
+    },
+    {
       "full_name": "NextAgentX/qoder-trae-workbuddy-switch",
       "repo_id": 1372725348,
       "reasons": [
@@ -7866,20 +7916,6 @@
         "description": "한국인을 위한 스킬 모음집 - 에이전트를 한국인으로",
         "created_at": "2026-03-24T16:39:30Z",
         "stars": 7962
-      }
-    },
-    {
-      "full_name": "Norman-bury/research-writing-skill",
-      "repo_id": 1172189879,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2027-01-01",
-      "meta": {
-        "language": "Python",
-        "description": "科研写作助手 (Research Writing Assistant)",
-        "created_at": "2026-03-04T03:09:32Z",
-        "stars": 3851
       }
     },
     {
@@ -8060,20 +8096,6 @@
       }
     },
     {
-      "full_name": "Ontos-AI/knowhere",
-      "repo_id": 1225188401,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Python",
-        "description": "Knowhere extracts, parses, and outputs structured chunks ready for AI Agents and RAG.",
-        "created_at": "2026-04-30T03:13:10Z",
-        "stars": 3788
-      }
-    },
-    {
       "full_name": "Open-Dev-Society/OpenStock",
       "repo_id": 1065936302,
       "reasons": [
@@ -8082,20 +8104,6 @@
       ],
       "first_seen": "2026-10-19",
       "meta": {}
-    },
-    {
-      "full_name": "Open-Less/openless",
-      "repo_id": 1222252809,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Rust",
-        "description": "Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS & Windows. (按住快捷键说话，松开即得润色后的文字)",
-        "created_at": "2026-04-27T07:25:49Z",
-        "stars": 3893
-      }
     },
     {
       "full_name": "OpenAEC-Foundation/open-pdf-studio",
@@ -8627,20 +8635,6 @@
       "meta": {}
     },
     {
-      "full_name": "Paramchoudhary/ResumeSkills",
-      "repo_id": 1145879202,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2027-01-01",
-      "meta": {
-        "language": null,
-        "description": "A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career changers, and professionals who want Claude Code to help with resume writing, ATS optimization, interview prep, and strategic job search.",
-        "created_at": "2026-01-30T10:29:46Z",
-        "stars": 3825
-      }
-    },
-    {
       "full_name": "ParthJadhav/app-store-screenshots",
       "repo_id": 1175285052,
       "reasons": [
@@ -8859,20 +8853,6 @@
       "meta": {}
     },
     {
-      "full_name": "PrismML-Eng/Bonsai-demo",
-      "repo_id": 1191984666,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2027-01-01",
-      "meta": {
-        "language": "Python",
-        "description": "Bonsai Demo",
-        "created_at": "2026-03-25T19:25:09Z",
-        "stars": 3843
-      }
-    },
-    {
       "full_name": "Pumpkin-MC/Pumpkin",
       "repo_id": 834966974,
       "reasons": [
@@ -9069,6 +9049,20 @@
         "description": null,
         "created_at": "2026-12-08T14:10:15Z",
         "stars": 3976
+      }
+    },
+    {
+      "full_name": "QwenLM/Qwen3-ASR",
+      "repo_id": 1143942597,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Python",
+        "description": "Qwen3-ASR is an open-source series of ASR models developed by the Qwen team at Alibaba Group, supporting stable multilingual speech/music/song recognition, language detection and timestamp prediction.",
+        "created_at": "2026-01-28T05:44:59Z",
+        "stars": 4120
       }
     },
     {
@@ -9644,20 +9638,6 @@
       }
     },
     {
-      "full_name": "ShawnPana/phone-harness",
-      "repo_id": 1327214801,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Python",
-        "description": "let your agent control your phone",
-        "created_at": "2026-08-07T22:28:53Z",
-        "stars": 3819
-      }
-    },
-    {
       "full_name": "ShayanAbbas1/dbdelve",
       "repo_id": 1337278971,
       "reasons": [
@@ -9802,20 +9782,6 @@
         "description": "An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training.",
         "created_at": "2026-10-05T04:28:31Z",
         "stars": 1354
-      }
-    },
-    {
-      "full_name": "Sophomoresty/gemini-web2api",
-      "repo_id": 1252289708,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2027-01-01",
-      "meta": {
-        "language": "Python",
-        "description": "Convert Google Gemini web into OpenAI-compatible API. Zero auth, cross-platform, single file.",
-        "created_at": "2026-05-28T11:25:55Z",
-        "stars": 3794
       }
     },
     {
@@ -10339,7 +10305,8 @@
       "full_name": "The-Mochy-Projects/Mochy-Music",
       "repo_id": 1270126592,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2027-01-01",
       "meta": {
@@ -11867,20 +11834,6 @@
       "meta": {}
     },
     {
-      "full_name": "agavra/tuicr",
-      "repo_id": 1130139388,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2027-01-01",
-      "meta": {
-        "language": "Rust",
-        "description": "a code review TUI with vim keybindings",
-        "created_at": "2026-01-08T04:55:34Z",
-        "stars": 3859
-      }
-    },
-    {
       "full_name": "agegr/pi-web",
       "repo_id": 1188718672,
       "reasons": [
@@ -12169,20 +12122,6 @@
         "description": "Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get a Paper. 🦞",
         "created_at": "2026-03-15T03:38:49Z",
         "stars": 14710
-      }
-    },
-    {
-      "full_name": "aiming-lab/SimpleMem",
-      "repo_id": 1126449798,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Python",
-        "description": "[ICML'26] SimpleMem: Efficient Lifelong Memory for LLM Agents — Text & Multimodal",
-        "created_at": "2026-01-01T23:53:40Z",
-        "stars": 3839
       }
     },
     {
@@ -12490,6 +12429,15 @@
       "meta": {}
     },
     {
+      "full_name": "alibaba/MNN",
+      "repo_id": 181436799,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {}
+    },
+    {
       "full_name": "alibaba/nacos",
       "repo_id": 137451403,
       "reasons": [
@@ -12682,6 +12630,20 @@
       }
     },
     {
+      "full_name": "amosblomqvist/learn",
+      "repo_id": 1345185947,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "TypeScript",
+        "description": "My AI learning system.",
+        "created_at": "2026-08-24T16:45:07Z",
+        "stars": 4470
+      }
+    },
+    {
       "full_name": "amosblomqvist/learnharness",
       "repo_id": 1422597771,
       "reasons": [
@@ -12809,7 +12771,8 @@
       "full_name": "angular/angular",
       "repo_id": 24195339,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-11-08",
       "meta": {}
@@ -12953,20 +12916,6 @@
         "description": "A free AI assistant and survival library that runs on your own computer, with no internet needed. Shows the source of every answer.",
         "created_at": "2026-10-24T19:12:41Z",
         "stars": 1034
-      }
-    },
-    {
-      "full_name": "anshpay/simbox",
-      "repo_id": 1488390077,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2027-01-01",
-      "meta": {
-        "language": "Python",
-        "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
-        "created_at": "2026-12-08T11:49:20Z",
-        "stars": 3867
       }
     },
     {
@@ -14698,7 +14647,8 @@
       "full_name": "binwiederhier/ntfy",
       "repo_id": 420503947,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-31",
       "meta": {}
@@ -15082,20 +15032,6 @@
       }
     },
     {
-      "full_name": "buchidonggua/dg-ai-notes",
-      "repo_id": 1289755707,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2027-01-01",
-      "meta": {
-        "language": "MDX",
-        "description": null,
-        "created_at": "2026-07-05T06:52:55Z",
-        "stars": 3899
-      }
-    },
-    {
       "full_name": "builderz-labs/mission-control",
       "repo_id": 1156797572,
       "reasons": [
@@ -15219,7 +15155,8 @@
       "full_name": "bytedance/deer-flow",
       "repo_id": 979115477,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-31",
       "meta": {}
@@ -15358,20 +15295,6 @@
       ],
       "first_seen": "2026-11-08",
       "meta": {}
-    },
-    {
-      "full_name": "caomaolufei/AIInfraGuide",
-      "repo_id": 1210157044,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2027-01-01",
-      "meta": {
-        "language": "Astro",
-        "description": "AI Infra 全栈从0入门学习资料：https://caomaolufei.github.io/AIInfraGuide/",
-        "created_at": "2026-04-14T06:24:13Z",
-        "stars": 3793
-      }
     },
     {
       "full_name": "career-ops-hq/career-ops",
@@ -16007,7 +15930,8 @@
       "full_name": "cloudflare/computer",
       "repo_id": 1260288940,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-10-19",
       "meta": {
@@ -16141,20 +16065,6 @@
       "meta": {}
     },
     {
-      "full_name": "code-yeongyu/lazycodex",
-      "repo_id": 1248955957,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion inside Codex.",
-        "created_at": "2026-05-25T07:56:45Z",
-        "stars": 3797
-      }
-    },
-    {
       "full_name": "codeWithNitish01/OpenUltron",
       "repo_id": 1475266930,
       "reasons": [
@@ -16187,7 +16097,8 @@
       "full_name": "codeforreal1/compressO",
       "repo_id": 717491059,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-31",
       "meta": {}
@@ -16686,7 +16597,8 @@
       "full_name": "cursor/cookbook",
       "repo_id": 1222301562,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-10-19",
       "meta": {
@@ -17880,10 +17792,25 @@
       }
     },
     {
+      "full_name": "diwennee/openreply",
+      "repo_id": 1303444609,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "TypeScript",
+        "description": "The open-source Manychat alternative",
+        "created_at": "2026-07-17T02:01:45Z",
+        "stars": 4068
+      }
+    },
+    {
       "full_name": "django/django",
       "repo_id": 4164482,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-11-08",
       "meta": {}
@@ -18296,20 +18223,6 @@
       }
     },
     {
-      "full_name": "duongductrong/Snapzy",
-      "repo_id": 1135203978,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-31",
-      "meta": {
-        "language": "Swift",
-        "description": "An open-source native macOS screenshot and screen recording app. A CleanShot X alternative.",
-        "created_at": "2026-01-15T19:29:33Z",
-        "stars": 3832
-      }
-    },
-    {
       "full_name": "duty1g/x64dbg-mcp-server",
       "repo_id": 1342886503,
       "reasons": [
@@ -18398,7 +18311,8 @@
       "full_name": "earendil-works/pi",
       "repo_id": 1035029907,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-31",
       "meta": {}
@@ -18884,6 +18798,20 @@
       }
     },
     {
+      "full_name": "ericosiu/ai-marketing-skills",
+      "repo_id": 1194197494,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Python",
+        "description": "Open-source AI marketing skills — growth experiments, sales pipeline, content ops, outbound, SEO, and finance automation",
+        "created_at": "2026-03-28T03:15:00Z",
+        "stars": 4069
+      }
+    },
+    {
       "full_name": "ericrisco/rsc-harness",
       "repo_id": 1254957761,
       "reasons": [
@@ -19146,6 +19074,20 @@
       ],
       "first_seen": "2026-10-27",
       "meta": {}
+    },
+    {
+      "full_name": "everettjf/PocketNT",
+      "repo_id": 1511970976,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "C++",
+        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+        "created_at": "2026-12-26T01:02:34Z",
+        "stars": 5574
+      }
     },
     {
       "full_name": "every-app/open-seo",
@@ -19861,20 +19803,6 @@
       "meta": {}
     },
     {
-      "full_name": "freestylefly/CodexGuide",
-      "repo_id": 1226917411,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "CodexGuide：面向全球初学者、创作者、开发者与团队的 Codex 实践指南",
-        "created_at": "2026-05-02T01:14:54Z",
-        "stars": 3817
-      }
-    },
-    {
       "full_name": "freestylefly/WeChatBridge",
       "repo_id": 1379003933,
       "reasons": [
@@ -20490,20 +20418,6 @@
       }
     },
     {
-      "full_name": "gnekt/My-Brain-Is-Full-Crew",
-      "repo_id": 1187817252,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Shell",
-        "description": "Built by a PhD whose memory was failing, whose diet was a mess, and whose anxiety had its own agenda. Most second brain tools ignore the fact that your brain doesn't work in isolation: your body and your mental health are part of the system too. This crew handles all three: knowledge, nutrition, and mental wellness.",
-        "created_at": "2026-03-21T07:52:53Z",
-        "stars": 3889
-      }
-    },
-    {
       "full_name": "go-git/go-git",
       "repo_id": 229030654,
       "reasons": [
@@ -20607,18 +20521,13 @@
       "meta": {}
     },
     {
-      "full_name": "golutra/golutra",
-      "repo_id": 1158449837,
+      "full_name": "goldmansachs/gs-quant",
+      "repo_id": 161840815,
       "reasons": [
-        "new_star"
+        "trending_recent"
       ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Rust",
-        "description": "Multi-agent AI orchestration platform for automation, workflows, and developer tools. Golutra transforms Codex, Claude Code, and OpenClaw into a unified agent system with parallel execution, task orchestration, long-running workflows, and AI productivity workspace.",
-        "created_at": "2026-02-15T11:49:39Z",
-        "stars": 3860
-      }
+      "first_seen": "2027-01-02",
+      "meta": {}
     },
     {
       "full_name": "goodnight000/api-anything",
@@ -20674,20 +20583,6 @@
         "description": "Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal.",
         "created_at": "2026-05-13T17:38:00Z",
         "stars": 3993
-      }
-    },
-    {
-      "full_name": "google-antigravity/antigravity-sdk-python",
-      "repo_id": 1225005463,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Python",
-        "description": "A Python library for building AI agents that leverage the full power of Google Antigravity.",
-        "created_at": "2026-04-29T21:12:19Z",
-        "stars": 3790
       }
     },
     {
@@ -21219,7 +21114,8 @@
       "full_name": "grafana/grafana",
       "repo_id": 15111821,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-07",
       "meta": {}
@@ -21299,6 +21195,20 @@
       ],
       "first_seen": "2026-12-08",
       "meta": {}
+    },
+    {
+      "full_name": "graykode/abtop",
+      "repo_id": 1195165448,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Rust",
+        "description": "Like htop, but for AI coding agents. Monitor Claude    Code & Codex CLI sessions, tokens, context window,    rate limits, and ports in real-time.",
+        "created_at": "2026-03-29T10:12:20Z",
+        "stars": 3935
+      }
     },
     {
       "full_name": "greensock/GSAP",
@@ -21661,7 +21571,8 @@
       "full_name": "hatchet-dev/hatchet",
       "repo_id": 732124850,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-11",
       "meta": {}
@@ -21827,6 +21738,15 @@
         "created_at": "2026-02-08T22:08:17Z",
         "stars": 31655
       }
+    },
+    {
+      "full_name": "hexgrad/kokoro",
+      "repo_id": 915054134,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {}
     },
     {
       "full_name": "heydamir/unslop",
@@ -22012,6 +21932,20 @@
       "meta": {}
     },
     {
+      "full_name": "hoowhoami/EchoMusic",
+      "repo_id": 1149419148,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "TypeScript",
+        "description": "🎉 一个简约的第三方酷狗概念版音乐播放器",
+        "created_at": "2026-02-04T04:58:36Z",
+        "stars": 4347
+      }
+    },
+    {
       "full_name": "horizon-rust/horizon",
       "repo_id": 1403446451,
       "reasons": [
@@ -22093,6 +22027,15 @@
         "created_at": "2026-10-04T07:16:03Z",
         "stars": 4198
       }
+    },
+    {
+      "full_name": "huggingface/speech-to-speech",
+      "repo_id": 839428333,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {}
     },
     {
       "full_name": "huggingface/trl",
@@ -22340,7 +22283,8 @@
       "full_name": "iart-ai/motion-skills",
       "repo_id": 1276940779,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-12-30",
       "meta": {
@@ -22479,20 +22423,6 @@
       ],
       "first_seen": "2026-10-25",
       "meta": {}
-    },
-    {
-      "full_name": "ilysenko/codex-desktop-linux",
-      "repo_id": 1150380174,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "JavaScript",
-        "description": "Unofficial ChatGPT desktop app for Linux (formerly the Codex app), built locally from OpenAI’s official macOS app. Includes Chat, Work, and Codex. Packages for Debian/Ubuntu (.deb), Fedora/openSUSE (.rpm), Arch (pacman), Nix/NixOS, and AppImage, with Wayland and X11 support.",
-        "created_at": "2026-02-05T07:57:25Z",
-        "stars": 3896
-      }
     },
     {
       "full_name": "img2threejs/img2threejs",
@@ -22941,6 +22871,20 @@
       ],
       "first_seen": "2026-12-31",
       "meta": {}
+    },
+    {
+      "full_name": "jakubkrehel/make-interfaces-feel-better",
+      "repo_id": 1180346677,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Markdown",
+        "description": "An agent skill that helps make your interfaces feel better.",
+        "created_at": "2026-03-13T00:25:09Z",
+        "stars": 4755
+      }
     },
     {
       "full_name": "jakubkrehel/skills",
@@ -23719,7 +23663,8 @@
       "full_name": "kalil0321/reverse-api-engineer",
       "repo_id": 1121759870,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-31",
       "meta": {}
@@ -23753,6 +23698,15 @@
         "created_at": "2026-08-03T07:44:33Z",
         "stars": 2337
       }
+    },
+    {
+      "full_name": "karma9874/AndroRAT",
+      "repo_id": 249151155,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {}
     },
     {
       "full_name": "karpathy/autoresearch",
@@ -24222,6 +24176,15 @@
       "meta": {}
     },
     {
+      "full_name": "kubernetes-sigs/gateway-api",
+      "repo_id": 219058535,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {}
+    },
+    {
       "full_name": "kubernetes-sigs/kueue",
       "repo_id": 459870310,
       "reasons": [
@@ -24487,6 +24450,15 @@
         "trending_recent"
       ],
       "first_seen": "2026-11-07",
+      "meta": {}
+    },
+    {
+      "full_name": "languagetool-org/languagetool",
+      "repo_id": 11981144,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
       "meta": {}
     },
     {
@@ -25161,6 +25133,15 @@
       "meta": {}
     },
     {
+      "full_name": "loft-sh/vcluster",
+      "repo_id": 355946670,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {}
+    },
+    {
       "full_name": "logisim-evolution/logisim-evolution",
       "repo_id": 24217298,
       "reasons": [
@@ -25750,6 +25731,15 @@
       }
     },
     {
+      "full_name": "mastra-ai/mastra",
+      "repo_id": 839037098,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {}
+    },
+    {
       "full_name": "matt1398/claude-devtools",
       "repo_id": 1152166697,
       "reasons": [
@@ -25872,6 +25862,20 @@
       ],
       "first_seen": "2026-11-03",
       "meta": {}
+    },
+    {
+      "full_name": "mayukh4/linux-android",
+      "repo_id": 1170184328,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Shell",
+        "description": "Turn an old Android phone into a GPU-accelerated Linux desktop (XFCE4 / KDE Plasma / LXQt / MATE) or a Home Assistant smart home server — using Termux. No root, no PC, no cloud.",
+        "created_at": "2026-03-01T20:26:26Z",
+        "stars": 4173
+      }
     },
     {
       "full_name": "mcncarl/jianying-headless",
@@ -26769,20 +26773,6 @@
       }
     },
     {
-      "full_name": "mnemosyne-oss/mnemosyne",
-      "repo_id": 1202070696,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2027-01-01",
-      "meta": {
-        "language": "Python",
-        "description": "Zero-cloud AI memory that works everywhere. SQLite-backed. One pure-Python dependency.",
-        "created_at": "2026-04-05T14:59:04Z",
-        "stars": 3887
-      }
-    },
-    {
       "full_name": "mnfst/awesome-free-llm-apis",
       "repo_id": 1188180267,
       "reasons": [
@@ -27299,6 +27289,20 @@
       ],
       "first_seen": "2026-10-19",
       "meta": {}
+    },
+    {
+      "full_name": "n0de-sudo/Perfect-Rules",
+      "repo_id": 1360109245,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "JavaScript",
+        "description": "V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。",
+        "created_at": "2026-09-07T10:51:45Z",
+        "stars": 4085
+      }
     },
     {
       "full_name": "n8n-io/n8n",
@@ -27903,6 +27907,15 @@
       "meta": {}
     },
     {
+      "full_name": "nocobase/nocobase",
+      "repo_id": 306829688,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {}
+    },
+    {
       "full_name": "nocodb/nocodb",
       "repo_id": 108761645,
       "reasons": [
@@ -28104,20 +28117,6 @@
       ],
       "first_seen": "2026-11-08",
       "meta": {}
-    },
-    {
-      "full_name": "nv-tlabs/kimodo",
-      "repo_id": 1183645536,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Python",
-        "description": "Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.",
-        "created_at": "2026-03-16T20:19:30Z",
-        "stars": 3817
-      }
     },
     {
       "full_name": "nvdriver/nvdriver",
@@ -28324,6 +28323,20 @@
         "description": "The Swiss Army Knife of Offline AI. Chat, see, speak, and generate images on your phone or Mac — GGUF LLMs, vision, Whisper speech-to-text, Stable Diffusion, tool calling, and local-network servers. Runs on your CPU, GPU, or NPU. No account, no API key, zero data leaves your device.",
         "created_at": "2026-01-29T11:00:58Z",
         "stars": 4024
+      }
+    },
+    {
+      "full_name": "offhive/nectarlink",
+      "repo_id": 1404840859,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Rust",
+        "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+        "created_at": "2026-10-04T21:12:31Z",
+        "stars": 11740
       }
     },
     {
@@ -28778,20 +28791,6 @@
       "meta": {}
     },
     {
-      "full_name": "open-webui/open-terminal",
-      "repo_id": 1154879377,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-31",
-      "meta": {
-        "language": "Python",
-        "description": "A remote machine API 👾",
-        "created_at": "2026-02-10T21:57:30Z",
-        "stars": 3844
-      }
-    },
-    {
       "full_name": "open-wxa/wxa-runner",
       "repo_id": 1417558351,
       "reasons": [
@@ -29093,7 +29092,8 @@
       "full_name": "opendatalab/MinerU",
       "repo_id": 765083837,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-31",
       "meta": {}
@@ -29391,6 +29391,15 @@
         "fast_riser"
       ],
       "first_seen": "2026-11-03",
+      "meta": {}
+    },
+    {
+      "full_name": "organicmaps/organicmaps",
+      "repo_id": 324829379,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
       "meta": {}
     },
     {
@@ -30302,6 +30311,20 @@
       "meta": {}
     },
     {
+      "full_name": "poteto/brainmaxxing",
+      "repo_id": 1168230020,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Python",
+        "description": "stupid simple persistent memory and skill improvement",
+        "created_at": "2026-02-27T06:34:07Z",
+        "stars": 4222
+      }
+    },
+    {
       "full_name": "poteto/hiring-without-whiteboards",
       "repo_id": 85031442,
       "reasons": [
@@ -30578,7 +30601,8 @@
       "full_name": "qarmin/czkawka",
       "repo_id": 292065578,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-31",
       "meta": {}
@@ -31147,7 +31171,8 @@
       "full_name": "restic/restic",
       "repo_id": 19205896,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-15",
       "meta": {}
@@ -31448,6 +31473,20 @@
       "meta": {}
     },
     {
+      "full_name": "runkids/skillshare",
+      "repo_id": 1134144797,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Go",
+        "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+        "created_at": "2026-01-14T10:07:46Z",
+        "stars": 3969
+      }
+    },
+    {
       "full_name": "rushiranpise/Shizuku-Next",
       "repo_id": 1389873042,
       "reasons": [
@@ -31736,6 +31775,15 @@
       }
     },
     {
+      "full_name": "schlagmichdoch/PairDrop",
+      "repo_id": 586248938,
+      "reasons": [
+        "trending_recent"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {}
+    },
+    {
       "full_name": "schollz/croc",
       "repo_id": 107286889,
       "reasons": [
@@ -31766,20 +31814,6 @@
         "description": "Here is a dlssg for RTX30 Series GPU ",
         "created_at": "2026-09-07T16:16:48Z",
         "stars": 4629
-      }
-    },
-    {
-      "full_name": "seakee/CPA-Manager-Plus",
-      "repo_id": 1241362619,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Go",
-        "description": "A self-hosted CPA / CLIProxyAPI management panel and AI gateway observability dashboard for requests, usage, cost, quota, failures, and account health.",
-        "created_at": "2026-05-17T09:41:43Z",
-        "stars": 3885
       }
     },
     {
@@ -31903,20 +31937,6 @@
       "meta": {}
     },
     {
-      "full_name": "shadcn-ui/lint",
-      "repo_id": 1354701193,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-31",
-      "meta": {
-        "language": "TypeScript",
-        "description": "An agent-first linter for Tailwind design systems. Write design system rules that agents can verify.",
-        "created_at": "2026-09-02T11:51:38Z",
-        "stars": 3900
-      }
-    },
-    {
       "full_name": "shadcn/improve",
       "repo_id": 1264986626,
       "reasons": [
@@ -31974,7 +31994,8 @@
       "full_name": "shanraisshan/claude-code-best-practice",
       "repo_id": 1087192965,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-12-31",
       "meta": {}
@@ -32028,7 +32049,8 @@
       "full_name": "sharkdp/bat",
       "repo_id": 130464961,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-11-08",
       "meta": {}
@@ -32307,6 +32329,20 @@
       "meta": {}
     },
     {
+      "full_name": "simonlin1212/TradingAgents-astock",
+      "repo_id": 1237174940,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "Python",
+        "description": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debate, risk assessment。",
+        "created_at": "2026-05-13T00:22:30Z",
+        "stars": 4299
+      }
+    },
+    {
       "full_name": "simonlin1212/Vibe-Research",
       "repo_id": 1289743790,
       "reasons": [
@@ -32459,20 +32495,6 @@
         "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
         "created_at": "2026-12-06T21:12:44Z",
         "stars": 3019
-      }
-    },
-    {
-      "full_name": "skyhook-io/radar",
-      "repo_id": 1137865761,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Go",
-        "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
-        "created_at": "2026-01-20T00:09:40Z",
-        "stars": 3859
       }
     },
     {
@@ -33202,6 +33224,20 @@
       }
     },
     {
+      "full_name": "strukto-ai/mirage",
+      "repo_id": 1231135337,
+      "reasons": [
+        "new_star"
+      ],
+      "first_seen": "2027-01-02",
+      "meta": {
+        "language": "TypeScript",
+        "description": "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
+        "created_at": "2026-05-06T17:00:48Z",
+        "stars": 4094
+      }
+    },
+    {
       "full_name": "sudiptacmd/homedroid",
       "repo_id": 1396072736,
       "reasons": [
@@ -33278,20 +33314,6 @@
       ],
       "first_seen": "2026-10-31",
       "meta": {}
-    },
-    {
-      "full_name": "sw33tLie/macshot",
-      "repo_id": 1179087934,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Swift",
-        "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
-        "created_at": "2026-03-11T17:15:44Z",
-        "stars": 3833
-      }
     },
     {
       "full_name": "sybil-solutions/inference-optimisation-skill",
@@ -33448,7 +33470,8 @@
       "full_name": "tailwindlabs/tailwindcss",
       "repo_id": 106017343,
       "reasons": [
-        "trending_recent"
+        "trending_recent",
+        "fast_riser"
       ],
       "first_seen": "2026-11-08",
       "meta": {}
@@ -34588,20 +34611,6 @@
       "meta": {}
     },
     {
-      "full_name": "tutti-os/tutti",
-      "repo_id": 1267314128,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "TypeScript",
-        "description": "Where people and agents build in tune.",
-        "created_at": "2026-06-12T12:29:05Z",
-        "stars": 3843
-      }
-    },
-    {
       "full_name": "tvytlx/ai-agent-deep-dive",
       "repo_id": 1197160875,
       "reasons": [
@@ -35496,20 +35505,6 @@
       ],
       "first_seen": "2026-10-24",
       "meta": {}
-    },
-    {
-      "full_name": "vladelaina/BongoCat",
-      "repo_id": 1343167809,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "C",
-        "description": "🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!Don't be shy, Join Here🧸: https://discord.gg/vf8jqnattk",
-        "created_at": "2026-08-22T21:06:36Z",
-        "stars": 3820
-      }
     },
     {
       "full_name": "vllm-project/semantic-router",
@@ -36552,7 +36547,8 @@
       "full_name": "xikhar/pixelcore",
       "repo_id": 1482853152,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-12-30",
       "meta": {
@@ -36788,20 +36784,6 @@
       }
     },
     {
-      "full_name": "yaojingang/GEOFlow",
-      "repo_id": 1209396858,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "PHP",
-        "description": "Open-source GEO content engineering and multi-site distribution platform with AI quality inspection, illustrated admin help, hosted sites, browser-assisted publishing, and signed updates.",
-        "created_at": "2026-04-13T11:42:03Z",
-        "stars": 3853
-      }
-    },
-    {
       "full_name": "yash-srivastava/Overdrive-release",
       "repo_id": 1144397045,
       "reasons": [
@@ -36966,20 +36948,6 @@
         "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
         "created_at": "2026-09-27T06:19:36Z",
         "stars": 6446
-      }
-    },
-    {
-      "full_name": "yilewang/llm-for-zotero",
-      "repo_id": 1144694071,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-31",
-      "meta": {
-        "language": "TypeScript",
-        "description": "An open-source research agent system for your Zotero library.",
-        "created_at": "2026-01-29T00:13:12Z",
-        "stars": 3838
       }
     },
     {
@@ -37153,20 +37121,6 @@
       ],
       "first_seen": "2026-10-24",
       "meta": {}
-    },
-    {
-      "full_name": "yvgude/lean-ctx",
-      "repo_id": 1189918673,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-10-19",
-      "meta": {
-        "language": "Rust",
-        "description": "LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect recorded evidence. Open-source Engine: CLI, MCP, hooks and supported proxy paths.",
-        "created_at": "2026-03-23T19:48:59Z",
-        "stars": 3889
-      }
     },
     {
       "full_name": "yynxxxxx/Codex-X",
@@ -37629,7 +37583,8 @@
       "full_name": "zhinea/tinydroid",
       "repo_id": 1514605974,
       "reasons": [
-        "new_star"
+        "new_star",
+        "fast_riser"
       ],
       "first_seen": "2026-12-31",
       "meta": {
@@ -37794,20 +37749,6 @@
       ],
       "first_seen": "2026-10-19",
       "meta": {}
-    },
-    {
-      "full_name": "zlab-princeton-internal/writing-guide",
-      "repo_id": 1202320150,
-      "reasons": [
-        "new_star"
-      ],
-      "first_seen": "2026-12-30",
-      "meta": {
-        "language": null,
-        "description": "Paper writing guide for Zhuang Liu Lab @ Princeton University",
-        "created_at": "2026-04-05T22:17:08Z",
-        "stars": 3793
-      }
     },
     {
       "full_name": "zortos293/Lichii",
